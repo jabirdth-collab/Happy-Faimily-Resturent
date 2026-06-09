@@ -1,0 +1,6 @@
+{
+  "name": "Happy Family Restaurant",
+  "description": "Delicious Food, Fast Service & Family Atmosphere",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
